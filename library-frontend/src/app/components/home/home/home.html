@@ -1,0 +1,22 @@
+<mat-toolbar color="primary">
+  <span>📚 Biblioteca Virtual</span>
+  <span class="spacer"></span>
+</mat-toolbar>
+
+<div class="home-container">
+  <h2>Bem-vindo à sua Biblioteca</h2>
+  <p>Explore livros, gêneros e autores com facilidade.</p>
+
+  <div class="buttons">
+    <button mat-raised-button color="primary" (click)="show('books')">📖 Ver Livros</button>
+    <button mat-raised-button color="accent" (click)="show('genres')">🎭 Ver Gêneros</button>
+    <button mat-raised-button color="warn" (click)="show('authors')">✍️ Ver Autores</button>
+  </div>
+
+  <!-- Alterna conteúdo sem mudar URL -->
+  <div class="content">
+    <app-books *ngIf="view === 'books'"></app-books>
+    <app-genres *ngIf="view === 'genres'"></app-genres>
+    <app-authors *ngIf="view === 'authors'"></app-authors>
+  </div>
+</div>

@@ -1,0 +1,388 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Italo\\Documents\\API\\WebAppLibrary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2DD91948-2C8E-41E9-9F4B-191917866CA1}|..\\Library.UnitTest\\Library.UnitTest.csproj|c:\\users\\italo\\documents\\api\\library.unittest\\library.unittest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73BA71E3-F5D7-A0A5-3B93-DEBCF94A770F}|..\\Library.Domain\\Library.Domain.csproj|c:\\users\\italo\\documents\\api\\library.domain\\entities\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73BA71E3-F5D7-A0A5-3B93-DEBCF94A770F}|..\\Library.Domain\\Library.Domain.csproj|c:\\users\\italo\\documents\\api\\library.domain\\requests\\bookrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73BA71E3-F5D7-A0A5-3B93-DEBCF94A770F}|..\\Library.Domain\\Library.Domain.csproj|c:\\users\\italo\\documents\\api\\library.domain\\entities\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{295C3FC2-8000-BF2D-F007-E9CCD2E00B48}|..\\Library.Application\\Library.Application.csproj|c:\\users\\italo\\documents\\api\\library.application\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9998E590-B0AB-7E57-1519-3CEC0AC4F45F}|..\\Library.Infrastructure\\Library.Infrastructure.csproj|c:\\users\\italo\\documents\\api\\library.infrastructure\\repository\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA990E03-443E-8F51-E75E-8E613E967275}|WebAppLibrary.csproj|c:\\users\\italo\\documents\\api\\webapplibrary\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA990E03-443E-8F51-E75E-8E613E967275}|WebAppLibrary.csproj|solutionrelative:controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{295C3FC2-8000-BF2D-F007-E9CCD2E00B48}|..\\Library.Application\\Library.Application.csproj|c:\\users\\italo\\documents\\api\\library.application\\services\\interface\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{295C3FC2-8000-BF2D-F007-E9CCD2E00B48}|..\\Library.Application\\Library.Application.csproj|c:\\users\\italo\\documents\\api\\library.application\\services\\genreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA990E03-443E-8F51-E75E-8E613E967275}|WebAppLibrary.csproj|c:\\users\\italo\\documents\\api\\webapplibrary\\controllers\\genrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA990E03-443E-8F51-E75E-8E613E967275}|WebAppLibrary.csproj|solutionrelative:controllers\\genrescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73BA71E3-F5D7-A0A5-3B93-DEBCF94A770F}|..\\Library.Domain\\Library.Domain.csproj|c:\\users\\italo\\documents\\api\\library.domain\\requests\\genrerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{295C3FC2-8000-BF2D-F007-E9CCD2E00B48}|..\\Library.Application\\Library.Application.csproj|c:\\users\\italo\\documents\\api\\library.application\\services\\interface\\igenreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA990E03-443E-8F51-E75E-8E613E967275}|WebAppLibrary.csproj|c:\\users\\italo\\documents\\api\\webapplibrary\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA990E03-443E-8F51-E75E-8E613E967275}|WebAppLibrary.csproj|solutionrelative:controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{295C3FC2-8000-BF2D-F007-E9CCD2E00B48}|..\\Library.Application\\Library.Application.csproj|c:\\users\\italo\\documents\\api\\library.application\\services\\authorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{295C3FC2-8000-BF2D-F007-E9CCD2E00B48}|..\\Library.Application\\Library.Application.csproj|c:\\users\\italo\\documents\\api\\library.application\\services\\interface\\iauthorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{295C3FC2-8000-BF2D-F007-E9CCD2E00B48}|..\\Library.Application\\Library.Application.csproj|c:\\users\\italo\\documents\\api\\library.application\\mapping\\libraryprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA990E03-443E-8F51-E75E-8E613E967275}|WebAppLibrary.csproj|c:\\users\\italo\\documents\\api\\webapplibrary\\webapplibrary.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{BA990E03-443E-8F51-E75E-8E613E967275}|WebAppLibrary.csproj|solutionrelative:webapplibrary.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73BA71E3-F5D7-A0A5-3B93-DEBCF94A770F}|..\\Library.Domain\\Library.Domain.csproj|c:\\users\\italo\\documents\\api\\library.domain\\dtos\\genredto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73BA71E3-F5D7-A0A5-3B93-DEBCF94A770F}|..\\Library.Domain\\Library.Domain.csproj|c:\\users\\italo\\documents\\api\\library.domain\\dtos\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9998E590-B0AB-7E57-1519-3CEC0AC4F45F}|..\\Library.Infrastructure\\Library.Infrastructure.csproj|c:\\users\\italo\\documents\\api\\library.infrastructure\\persistence\\librarydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA990E03-443E-8F51-E75E-8E613E967275}|WebAppLibrary.csproj|c:\\users\\italo\\documents\\api\\webapplibrary\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BA990E03-443E-8F51-E75E-8E613E967275}|WebAppLibrary.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA990E03-443E-8F51-E75E-8E613E967275}|WebAppLibrary.csproj|c:\\users\\italo\\documents\\api\\webapplibrary\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BA990E03-443E-8F51-E75E-8E613E967275}|WebAppLibrary.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9998E590-B0AB-7E57-1519-3CEC0AC4F45F}|..\\Library.Infrastructure\\Library.Infrastructure.csproj|c:\\users\\italo\\documents\\api\\library.infrastructure\\persistence\\librarydbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9998E590-B0AB-7E57-1519-3CEC0AC4F45F}|..\\Library.Infrastructure\\Library.Infrastructure.csproj|c:\\users\\italo\\documents\\api\\library.infrastructure\\library.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Library.UnitTest.csproj",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.UnitTest\\Library.UnitTest.csproj",
+              "RelativeDocumentMoniker": "..\\Library.UnitTest\\Library.UnitTest.csproj",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.UnitTest\\Library.UnitTest.csproj",
+              "RelativeToolTip": "..\\Library.UnitTest\\Library.UnitTest.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-05T04:30:21.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Domain\\Entities\\Genre.cs",
+              "RelativeDocumentMoniker": "..\\Library.Domain\\Entities\\Genre.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Domain\\Entities\\Genre.cs",
+              "RelativeToolTip": "..\\Library.Domain\\Entities\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T04:23:30.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Domain\\Entities\\Author.cs",
+              "RelativeDocumentMoniker": "..\\Library.Domain\\Entities\\Author.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Domain\\Entities\\Author.cs",
+              "RelativeToolTip": "..\\Library.Domain\\Entities\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T04:22:37.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Infrastructure\\Repository\\BookRepository.cs",
+              "RelativeDocumentMoniker": "..\\Library.Infrastructure\\Repository\\BookRepository.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Infrastructure\\Repository\\BookRepository.cs",
+              "RelativeToolTip": "..\\Library.Infrastructure\\Repository\\BookRepository.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAUwD8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:28:21.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IGenreService.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Application\\Services\\Interface\\IGenreService.cs",
+              "RelativeDocumentMoniker": "..\\Library.Application\\Services\\Interface\\IGenreService.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Application\\Services\\Interface\\IGenreService.cs",
+              "RelativeToolTip": "..\\Library.Application\\Services\\Interface\\IGenreService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:38:40.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthorService.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Application\\Services\\AuthorService.cs",
+              "RelativeDocumentMoniker": "..\\Library.Application\\Services\\AuthorService.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Application\\Services\\AuthorService.cs",
+              "RelativeToolTip": "..\\Library.Application\\Services\\AuthorService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwC4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:46:39.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Application\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "..\\Library.Application\\Services\\BookService.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Application\\Services\\BookService.cs",
+              "RelativeToolTip": "..\\Library.Application\\Services\\BookService.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAADwv2IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:38:34.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Domain\\Requests\\BookRequest.cs",
+              "RelativeDocumentMoniker": "..\\Library.Domain\\Requests\\BookRequest.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Domain\\Requests\\BookRequest.cs",
+              "RelativeToolTip": "..\\Library.Domain\\Requests\\BookRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:41:03.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GenresController.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\WebAppLibrary\\Controllers\\GenresController.cs",
+              "RelativeDocumentMoniker": "Controllers\\GenresController.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\WebAppLibrary\\Controllers\\GenresController.cs",
+              "RelativeToolTip": "Controllers\\GenresController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwC4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:42:12.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\WebAppLibrary\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\WebAppLibrary\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "Controllers\\BooksController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAUwEEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:39:30.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IAuthorService.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Application\\Services\\Interface\\IAuthorService.cs",
+              "RelativeDocumentMoniker": "..\\Library.Application\\Services\\Interface\\IAuthorService.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Application\\Services\\Interface\\IAuthorService.cs",
+              "RelativeToolTip": "..\\Library.Application\\Services\\Interface\\IAuthorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:38:38.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IBookService.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Application\\Services\\Interface\\IBookService.cs",
+              "RelativeDocumentMoniker": "..\\Library.Application\\Services\\Interface\\IBookService.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Application\\Services\\Interface\\IBookService.cs",
+              "RelativeToolTip": "..\\Library.Application\\Services\\Interface\\IBookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:50:17.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "WebAppLibrary.http",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\WebAppLibrary\\WebAppLibrary.http",
+              "RelativeDocumentMoniker": "WebAppLibrary.http",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\WebAppLibrary\\WebAppLibrary.http",
+              "RelativeToolTip": "WebAppLibrary.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-04T03:05:48.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LibraryProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Application\\Mapping\\LibraryProfile.cs",
+              "RelativeDocumentMoniker": "..\\Library.Application\\Mapping\\LibraryProfile.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Application\\Mapping\\LibraryProfile.cs",
+              "RelativeToolTip": "..\\Library.Application\\Mapping\\LibraryProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:42:15.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GenreService.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Application\\Services\\GenreService.cs",
+              "RelativeDocumentMoniker": "..\\Library.Application\\Services\\GenreService.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Application\\Services\\GenreService.cs",
+              "RelativeToolTip": "..\\Library.Application\\Services\\GenreService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T02:29:02.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthorsController.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\WebAppLibrary\\Controllers\\AuthorsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthorsController.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\WebAppLibrary\\Controllers\\AuthorsController.cs",
+              "RelativeToolTip": "Controllers\\AuthorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:35:58.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GenreRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Domain\\Requests\\GenreRequest.cs",
+              "RelativeDocumentMoniker": "..\\Library.Domain\\Requests\\GenreRequest.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Domain\\Requests\\GenreRequest.cs",
+              "RelativeToolTip": "..\\Library.Domain\\Requests\\GenreRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T02:28:00.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GenreDto.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Domain\\DTOs\\GenreDto.cs",
+              "RelativeDocumentMoniker": "..\\Library.Domain\\DTOs\\GenreDto.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Domain\\DTOs\\GenreDto.cs",
+              "RelativeToolTip": "..\\Library.Domain\\DTOs\\GenreDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:47:29.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BookDto.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Domain\\DTOs\\BookDto.cs",
+              "RelativeDocumentMoniker": "..\\Library.Domain\\DTOs\\BookDto.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Domain\\DTOs\\BookDto.cs",
+              "RelativeToolTip": "..\\Library.Domain\\DTOs\\BookDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:47:50.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LibraryDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Infrastructure\\Persistence\\LibraryDbContext.cs",
+              "RelativeDocumentMoniker": "..\\Library.Infrastructure\\Persistence\\LibraryDbContext.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Infrastructure\\Persistence\\LibraryDbContext.cs",
+              "RelativeToolTip": "..\\Library.Infrastructure\\Persistence\\LibraryDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:29:23.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\WebAppLibrary\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\WebAppLibrary\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-04T03:03:04.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\WebAppLibrary\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\WebAppLibrary\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-04T02:59:52.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LibraryDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Infrastructure\\Persistence\\LibraryDbContextFactory.cs",
+              "RelativeDocumentMoniker": "..\\Library.Infrastructure\\Persistence\\LibraryDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Infrastructure\\Persistence\\LibraryDbContextFactory.cs",
+              "RelativeToolTip": "..\\Library.Infrastructure\\Persistence\\LibraryDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:14:03.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Library.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\Italo\\Documents\\API\\Library.Infrastructure\\Library.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "..\\Library.Infrastructure\\Library.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Italo\\Documents\\API\\Library.Infrastructure\\Library.Infrastructure.csproj",
+              "RelativeToolTip": "..\\Library.Infrastructure\\Library.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-04T02:57:05.704Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

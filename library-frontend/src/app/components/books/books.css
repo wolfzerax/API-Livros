@@ -1,0 +1,113 @@
+.bookshelf {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: repeating-linear-gradient(
+    to bottom,
+    #a67c52,
+    #a67c52 150px,
+    #8b5e3c 150px,
+    #8b5e3c 160px
+  );
+}
+
+.shelf {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px 0;
+}
+
+.book {
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.book:hover {
+  transform: translateY(-10px);
+}
+
+.spine {
+  position: absolute;
+  left: -8px;
+  top: 0;
+  bottom: 0;
+  width: 8px;
+  background: linear-gradient(to right, #5a3e2b, #8b5e3c);
+  border-radius: 2px 0 0 2px;
+}
+
+.book-card {
+  width: 120px;
+  height: 180px;
+  background: #fdf6e3;
+  border: 2px solid #8b5e3c;
+  border-radius: 4px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.book-card mat-card-title {
+  display: block;
+  font-size: clamp(14px, 2vw, 20px); /* adapta dinamicamente */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+
+.book-card mat-card-subtitle {
+  font-size: 0.75rem;
+  color: #555;
+}
+
+mat-paginator {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.book-dialog-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px;
+  background-color: #fdfaf6;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Georgia', serif;
+}
+
+.dialog-title {
+  font-family: 'Merriweather', serif;
+  font-size: 24px;
+  margin-bottom: 24px;
+  color: #4e342e;
+  text-align: center;
+}
+
+.book-dialog-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+.book-dialog-form mat-form-field {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}

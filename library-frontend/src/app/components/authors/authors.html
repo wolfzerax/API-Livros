@@ -1,0 +1,17 @@
+<div class="authors-container">
+  <h2>✍️ Autores</h2>
+  <button mat-raised-button color="primary" (click)="openCreateDialog()">➕ Adicionar Autor</button>
+
+  <div class="author-grid">
+    <mat-card *ngFor="let a of authors" class="author-card">
+      <mat-card-title>{{ a.name }}</mat-card-title>
+      <mat-card-content>
+        <p>{{ a.bio || 'Biografia não disponível.' }}</p>
+      </mat-card-content>
+      <mat-card-actions>
+        <button mat-button color="accent" (click)="openEditDialog(a)">Editar</button>
+        <button mat-button color="warn" (click)="deleteAuthor(a.id)">Excluir</button>
+      </mat-card-actions>
+    </mat-card>
+  </div>
+</div>

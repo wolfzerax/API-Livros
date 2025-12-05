@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../Library.Application/Library.Application.csproj" />
+  <Project Path="../Library.Domain/Library.Domain.csproj" />
+  <Project Path="../Library.Infrastructure/Library.Infrastructure.csproj" />
+  <Project Path="../Library.UnitTest/Library.UnitTest.csproj" Id="2dd91948-2c8e-41e9-9f4b-191917866ca1" />
+  <Project Path="WebAppLibrary.csproj" />
+</Solution>

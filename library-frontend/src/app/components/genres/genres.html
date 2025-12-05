@@ -1,0 +1,17 @@
+<div class="genres-container">
+  <h2>🎭 Gêneros Literários</h2>
+  <button mat-raised-button color="primary" (click)="openCreateDialog()">➕ Adicionar Gênero</button>
+
+  <div class="genre-grid">
+    <mat-card *ngFor="let g of genres" class="genre-card">
+      <mat-card-title>{{ g.name }}</mat-card-title>
+      <mat-card-content>
+        <p>{{ g.description || 'Sem descrição disponível.' }}</p>
+      </mat-card-content>
+      <mat-card-actions>
+        <button mat-button color="accent" (click)="openEditDialog(g)">Editar</button>
+        <button mat-button color="warn" (click)="deleteGenre(g.id)">Excluir</button>
+      </mat-card-actions>
+    </mat-card>
+  </div>
+</div>
